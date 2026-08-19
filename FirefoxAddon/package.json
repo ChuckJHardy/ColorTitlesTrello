@@ -8,5 +8,6 @@
   "engines": {
     "firefox": ">=34.0a1"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "multiprocess": true
 }
